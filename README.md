@@ -86,6 +86,4 @@ Focused on building scalable web solutions and functional mobile applications wi
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:0D1117&height=100&section=footer" width="100%" />
-  
-  **"Building ideas into reality through code."**
 </div>
